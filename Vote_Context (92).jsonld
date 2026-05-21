@@ -1,0 +1,56 @@
+{
+  "@context": {
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP100:body",
+      "@context": {
+        "references": {
+          "@id": "CIP100:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP100:referenceHash",
+              "@context": {
+                "hashDigest": "CIP100:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "comment": "CIP100:comment",
+        "externalUpdates": {
+          "@id": "CIP100:externalUpdates",
+          "@context": {
+            "title": "CIP100:update-title",
+            "uri": "CIP100:uri"
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [],
+  "body": {
+    "comment": "I’m voting yes because these upgrades improve some of Cardano’s most important long-term usability and infrastructure problems. CIP-159 enables cheaper DeFi interactions, micro-payments, better wallet revenue models, and stronger Layer 2 functionality. The Multi-Asset Treasury helps protect the treasury from ADA volatility by allowing stablecoins and other assets to eventually be held alongside ADA. Most importantly, Babel Fees could fundamentally improve crypto onboarding by letting users pay transaction fees in assets they already hold instead of requiring ADA first. That removes one of the biggest friction points in crypto. Over time, fee abstraction combined with technologies like Midnight could allow transactions to settle using tiny “dust” amounts in the background, making blockchain interactions feel effectively free and seamless to normal users. That kind of user experience is critical for mainstream adoption."
+  },
+  "hashAlgorithm": "blake2b-256"
+}
